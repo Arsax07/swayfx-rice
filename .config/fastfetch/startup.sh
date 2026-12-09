@@ -4,7 +4,7 @@ theme=$(cat ~/.config/themes/active 2>/dev/null)
 
 if [ "$theme" = "light" ]; then
   colors=(--color-keys "38;2;0;40;160" --color-title "38;2;120;0;90")
-  img=~/.config/fastfetch/assets/enso-black.png
+  img=~/.config/fastfetch/assets/enso-black-clean.png
 else
   colors=()
   img=~/.config/fastfetch/assets/enso-white-clean.png

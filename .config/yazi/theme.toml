@@ -1,12 +1,12 @@
 [app]
-overall = { bg = "#000000" }
+overall = { bg = "#ffffff" }
 
 [mgr]
-cwd = { fg = "#ffffff" }
+cwd = { fg = "#000000" }
 find_keyword = { fg = "#000000", bg = "#e5c07b", bold = true } # Yellow search highlight
-find_position = { fg = "#555555" }
-symlink_target = { fg = "#555555", italic = true }
-border_style = { fg = "#555555" }
+find_position = { fg = "#888888" }
+symlink_target = { fg = "#888888", italic = true }
+border_style = { fg = "#888888" }
 
 # --- THE YELLOW SELECTIONS ---
 marker_copied = { fg = "#000000", bg = "#e5c07b" } # Yellow bg
@@ -19,20 +19,20 @@ marker_selected = { fg = "#000000", bg = "#e5c07b", bold = true }
 mode_normal = { fg = "#000000", bg = "#e5c07b", bold = true }
 mode_select = { fg = "#000000", bg = "#e5c07b", bold = true }
 mode_unset = { fg = "#000000", bg = "#e5c07b", bold = true }
-progress_normal = { fg = "#ffffff", bg = "#555555" }
+progress_normal = { fg = "#000000", bg = "#888888" }
 progress_error = { fg = "#ffffff", bg = "#e06c75" } # Red for errors
-separator_style = { fg = "#555555" }
+separator_style = { fg = "#888888" }
 
 [indicator]
-parent = { fg = "#555555" }
+parent = { fg = "#888888" }
 current = { fg = "#e5c07b" } # Yellow current indicator
-preview = { fg = "#555555" }
+preview = { fg = "#888888" }
 padding = { open = "█", close = "█" }
 
 [pick]
-border = { fg = "#ffffff", bg = "#000000" }
+border = { fg = "#000000", bg = "#ffffff" }
 active = { fg = "#000000", bg = "#e5c07b" } # Yellow active menu item
-inactive = { fg = "#ffffff" }
+inactive = { fg = "#000000" }
 
 # --- FILE TYPE COLORS ---
 [filetype]

@@ -3,7 +3,7 @@ set $term foot
 set $menu wofi --show drun
 
 ### DISPLAY & LAYOUT
-seat seat0 xcursor_theme Bibata-Modern-Classic 24
+seat seat0 xcursor_theme Bibata-Modern-Ice 24
 output * resolution 1366x768 position 0 0
 gaps inner 4
 gaps outer 4
