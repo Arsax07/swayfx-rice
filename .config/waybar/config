@@ -34,7 +34,8 @@
         "format-wifi": "󰤨 {essid}",
         "format-ethernet": "󰈀",
         "format-disconnected": "󰤮",
-        "tooltip-format": "{ifname}\n{ipaddr}"
+        "tooltip-format": "{ifname}\n{ipaddr}",
+        "on-click": "foot -e nmtui"
     },
     "pulseaudio": {
         "format": "{icon} {volume}%",
@@ -43,7 +44,8 @@
             "default": ["󰕿", "󰖀", "󰕾"]
         },
         "scroll-step": 5,
-        "max-volume": 100
+        "max-volume": 100,
+        "on-click": "foot -e pulsemixer"
     },
     "battery": {
         "format": "{icon} {capacity}%",
@@ -53,6 +55,7 @@
         "format": "{} ",
         "exec": "~/.config/scripts/check-updates.sh",
         "interval": 3600,
-        "tooltip": false
+        "tooltip": false,
+        "on-click": "foot -e ~/.config/scripts/update-all.sh"
     }
 }
