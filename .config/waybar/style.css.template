@@ -64,8 +64,9 @@ window#waybar {
     color: @BAR_FG@;
 }
 
+
 #custom-updates {
     color: #00ff00; /* Bright green */
-    font-size: 16px;
-    padding-right: 10px;
+    font-size: 12px; /* Optimized size */
+    padding: 0 8px; /* Spacing between volume and battery */
 }

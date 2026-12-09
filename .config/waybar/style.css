@@ -63,3 +63,10 @@ window#waybar {
     padding: 0 10px;
     color: #ffffff;
 }
+
+
+#custom-updates {
+    color: #00ff00; /* Bright green */
+    font-size: 12px; /* Optimized size */
+    padding: 0 8px; /* Spacing between volume and battery */
+}

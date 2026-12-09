@@ -167,3 +167,6 @@ bindsym $mod+Shift+v floating toggle
 # Clipboard History
 exec wl-paste --watch cliphist store
 bindsym $mod+v exec sh -c "cliphist list | wofi --dmenu | cliphist decode | wl-copy"
+
+# Emoji Picker
+bindsym $mod+period exec ~/.config/scripts/wofi-emoji
