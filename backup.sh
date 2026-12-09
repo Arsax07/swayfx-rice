@@ -1,4 +1,7 @@
 #!/bin/bash
+# Automatically move to the Dotfiles directory, no matter where you run this from
+cd "$(dirname "$0")"
+
 echo "Backing up configs to ~/Dotfiles..."
 
 # Create directories

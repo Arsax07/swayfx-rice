@@ -6,6 +6,7 @@
     "margin-top": 6,
     "margin-left": 10,
     "margin-right": 10,
+    "spacing": 0,
     "modules-left": ["sway/workspaces"],
     "modules-center": ["clock"],
     "modules-right": ["custom/kdeconnect", "network", "pulseaudio", "battery"],
@@ -13,20 +14,12 @@
     "sway/workspaces": {
         "format": "{icon}",
         "format-icons": {
-            "1": "○",
-            "2": "○",
-            "3": "○",
-            "4": "○",
-            "5": "○",
+            "1": "○", "2": "○", "3": "○", "4": "○", "5": "○",
             "focused": "●",
             "default": "○"
         },
         "persistent-workspaces": {
-            "1": [],
-            "2": [],
-            "3": [],
-            "4": [],
-            "5": []
+            "1": [], "2": [], "3": [], "4": [], "5": []
         }
     },
     "clock": {
@@ -49,7 +42,9 @@
         "format-muted": "󰖁 MUTE",
         "format-icons": {
             "default": ["󰕿", "󰖀", "󰕾"]
-        }
+        },
+        "scroll-step": 5,
+        "max-volume": 100
     },
     "battery": {
         "format": "{icon} {capacity}%",
