@@ -149,3 +149,7 @@ exec swayidle -w \
 bindsym --locked XF86AudioPlay exec playerctl play-pause
 bindsym --locked XF86AudioNext exec playerctl next
 bindsym --locked XF86AudioPrev exec playerctl previous
+
+# Start gamma daemon and set contrast (1.30 = deep blacks)
+exec wl-gammarelay-rs run
+exec sleep 1 && busctl --user set-property rs.wl.gammarelay /outputs/eDP_1 rs.wl.gammarelay Gamma d 1.30
