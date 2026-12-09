@@ -10,6 +10,8 @@
     "modules-left": ["sway/workspaces"],
     "modules-center": ["clock"],
     "modules-right": ["custom/kdeconnect", "network", "pulseaudio", "battery"],
+
+    "modules-left": ["custom/updates", "sway/workspaces"],
     
     "sway/workspaces": {
         "format": "{icon}",
@@ -50,4 +52,12 @@
         "format": "{icon} {capacity}%",
         "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
     }
+
+    "custom/updates": {
+        "format": "{} ",
+        "exec": "~/.config/scripts/check-updates.sh",
+        "interval": 3600,
+        "tooltip": false
+    }
+
 }

@@ -63,3 +63,9 @@ window#waybar {
     padding: 0 10px;
     color: @BAR_FG@;
 }
+
+#custom-updates {
+    color: #00ff00; /* Bright green */
+    font-size: 16px;
+    padding-right: 10px;
+}
