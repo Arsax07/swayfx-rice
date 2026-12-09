@@ -1,0 +1,79 @@
+[app]
+overall = { bg = "@BG@" }
+
+[mgr]
+cwd = { fg = "@FG@" }
+find_keyword = { fg = "#000000", bg = "#e5c07b", bold = true } # Yellow search highlight
+find_position = { fg = "@FG_DIM@" }
+symlink_target = { fg = "@FG_DIM@", italic = true }
+border_style = { fg = "@FG_DIM@" }
+
+# --- THE YELLOW SELECTIONS ---
+marker_copied = { fg = "#000000", bg = "#e5c07b" } # Yellow bg
+marker_cut = { fg = "#000000", bg = "#e5c07b" }
+marker_marked = { fg = "#000000", bg = "#e5c07b" }
+marker_selected = { fg = "#000000", bg = "#e5c07b", bold = true }
+
+[status]
+# Make the normal mode block yellow
+mode_normal = { fg = "#000000", bg = "#e5c07b", bold = true }
+mode_select = { fg = "#000000", bg = "#e5c07b", bold = true }
+mode_unset = { fg = "#000000", bg = "#e5c07b", bold = true }
+progress_normal = { fg = "@FG@", bg = "@FG_DIM@" }
+progress_error = { fg = "#ffffff", bg = "#e06c75" } # Red for errors
+separator_style = { fg = "@FG_DIM@" }
+
+[indicator]
+parent = { fg = "@FG_DIM@" }
+current = { fg = "#e5c07b" } # Yellow current indicator
+preview = { fg = "@FG_DIM@" }
+padding = { open = "█", close = "█" }
+
+[pick]
+border = { fg = "@FG@", bg = "@BG@" }
+active = { fg = "#000000", bg = "#e5c07b" } # Yellow active menu item
+inactive = { fg = "@FG@" }
+
+# --- FILE TYPE COLORS ---
+[filetype]
+rules = [
+    # Directories are Blue
+    { mime = "inode/directory", fg = "#61afef", bold = true },
+    
+    # Executables and Scripts are Green
+    { mime = "application/x-executable", fg = "#98c379", bold = true },
+    { mime = "application/x-sharedlib", fg = "#98c379", bold = true },
+    { mime = "text/x-shellscript", fg = "#98c379", bold = true },
+    
+    # Documents / PDFs are Red
+    { mime = "application/pdf", fg = "#e06c75" },
+    { mime = "application/msword", fg = "#e06c75" },
+    { mime = "application/vnd.openxmlformats-officedocument.wordprocessingml.document", fg = "#e06c75" },
+    
+    # Images are Magenta/Pink
+    { mime = "image/*", fg = "#c678dd" },
+    
+    # Videos and Audio are Cyan
+    { mime = "video/*", fg = "#56b6c2" },
+    { mime = "audio/*", fg = "#56b6c2" },
+    
+    # Archives (zip, tar, etc) are Orange/Yellow
+    { mime = "application/zip", fg = "#d19a66" },
+    { mime = "application/x-tar", fg = "#d19a66" },
+    { mime = "application/x-bzip2", fg = "#d19a66" },
+    { mime = "application/x-gzip", fg = "#d19a66" },
+    { mime = "application/x-rar", fg = "#d19a66" },
+]
+
+[icon]
+rules = [
+    # Match icons to the filetype colors above
+    { mime = "inode/directory", fg = "#61afef" },
+    { mime = "application/x-executable", fg = "#98c379" },
+    { mime = "application/pdf", fg = "#e06c75" },
+    { mime = "image/*", fg = "#c678dd" },
+    { mime = "video/*", fg = "#56b6c2" },
+    { mime = "audio/*", fg = "#56b6c2" },
+    { mime = "application/zip", fg = "#d19a66" },
+    { mime = "application/x-tar", fg = "#d19a66" },
+]

@@ -1,0 +1,6 @@
+# Ignore caches and compiled files
+.cache/
+.local/share/nvim/
+# Ignore secrets
+.ssh/
+*.key

@@ -1,0 +1,33 @@
+[main]
+font=IBM Plex Mono:size=9:weight=bold
+pad=10x0
+
+# Dark Mode Colors (Black background, White text)
+[colors-dark]
+alpha=0.90
+background=@BG@
+foreground=@FG@
+regular0=@BG@
+regular1=ff5555
+regular2=50fa7b
+regular3=f1fa8c
+regular4=bd93f9
+regular5=ff79c6
+regular6=8be9fd
+regular7=@FG@
+
+# Light Mode Colors (White background, Black text)
+# This section isn't strictly necessary, but it's good practice.
+# foot will automatically use [colors-dark] by default.
+[colors-light]
+alpha=0.90
+background=@BG@
+foreground=@FG@
+regular0=@BG@
+regular1=ff5555
+regular2=50fa7b
+regular3=f1fa8c
+regular4=bd93f9
+regular5=ff79c6
+regular6=8be9fd
+regular7=@FG@

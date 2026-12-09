@@ -1,0 +1,12 @@
+font=IBM Plex Sans 10
+background-color=#000000dd
+text-color=#ffffff
+border-color=#ffffff
+border-size=2
+border-radius=12
+padding=12
+margin=10
+width=350
+height=150
+anchor=top-right
+default-timeout=5000

@@ -1,0 +1,65 @@
+* {
+    font-family: "IBM Plex Sans", "Symbols Nerd Font", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    border: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+#waybar > box {
+    background-color: @BAR_BG@;
+    color: @BAR_FG@;
+    border: 2px solid @BAR_FG@;
+    border-radius: 13px;
+    padding: 0 15px;
+    min-height: 22px;
+}
+
+.modules-left { padding-right: 80px; }
+.modules-right { padding-left: 80px; }
+
+/* Workspace dots: glyphs come from format-icons in the config */
+#workspaces button {
+    padding: 0 6px;
+    margin: 0;
+    color: @BAR_FG@;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-radius: 0;
+    font-size: 15px;
+}
+
+#workspaces button:hover {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+}
+
+#workspaces button.focused,
+#workspaces button.focused:hover {
+    color: @BAR_FG@;
+    background-color: transparent;
+    border: none;
+}
+
+#clock {
+    font-weight: bold;
+    font-size: 12px;
+    color: @BAR_FG@;
+}
+
+#network, #pulseaudio, #battery, #custom-kdeconnect {
+    padding: 0 10px;
+    color: @BAR_FG@;
+}

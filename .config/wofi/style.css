@@ -1,0 +1,51 @@
+window {
+    background-color: transparent;
+}
+
+#outer-box {
+    background-color: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 24px;
+    padding: 15px;
+}
+
+#input {
+    background-color: #000000;
+    background-image: none;
+    box-shadow: none;
+    border: 2px solid #555555;
+    border-radius: 15px;
+    min-height: 30px;
+    padding: 0 15px;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+    font-family: "IBM Plex Sans", "Symbols Nerd Font", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#inner-box {
+    background-color: transparent;
+}
+
+#entry {
+    padding: 8px 15px;
+    border-radius: 12px;
+    color: #ffffff;
+    background-color: transparent;
+    font-family: "IBM Plex Sans", "Symbols Nerd Font", monospace;
+    font-size: 12px;
+}
+
+#text {
+    color: #ffffff;
+}
+
+#entry:selected {
+    background-color: #ffffff;
+    outline: none;
+}
+
+#entry:selected #text {
+    color: #000000;
+}
