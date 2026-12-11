@@ -1,7 +1,7 @@
 font=IBM Plex Sans 10
-background-color=#ffffffdd
-text-color=#000000
-border-color=#000000
+background-color=#000000dd
+text-color=#ffffff
+border-color=#ffffff
 border-size=2
 border-radius=12
 padding=12

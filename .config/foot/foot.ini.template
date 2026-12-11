@@ -1,6 +1,6 @@
 [main]
 font=IBM Plex Mono:size=9:weight=bold
-pad=10x0
+pad=0x0
 
 # Dark Mode Colors (Black background, White text)
 [colors-dark]

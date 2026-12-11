@@ -3,7 +3,7 @@ set $term foot
 set $menu wofi --show drun
 
 ### DISPLAY & LAYOUT
-seat seat0 xcursor_theme Bibata-Modern-Ice 24
+seat seat0 xcursor_theme Bibata-Modern-Classic 24
 output * resolution 1366x768 position 0 0
 gaps inner 4
 gaps outer 4
@@ -35,7 +35,7 @@ input type:touchpad {
 bindsym $mod+Return exec $term
 bindsym $mod+q kill
 bindsym $mod+f fullscreen toggle
-
+bindsym $mod+t exec foot nvim
 # Wofi Menus
 bindsym $mod+Shift+t exec ~/.config/wofi/theme.sh
 bindsym $mod+Shift+p exec ~/.config/wofi/power.sh
