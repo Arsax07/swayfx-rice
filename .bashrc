@@ -7,6 +7,14 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-PS1='[\u@\h \W]\$ '
 ~/.config/fastfetch/startup.sh
-PS1="\[\e[1;33m\][\u@\h \w]\$ \[\e[0m\]"
+
+# Dynamic Prompt based on Light/Dark Theme
+THEME=$(cat ~/.config/themes/active 2>/dev/null)
+if [ "$THEME" = "light" ]; then
+    # Dark Magenta (ANSI color 35)
+    PS1="\[\e[1;35m\][\u@\h \w]\$ \[\e[0m\]"
+else
+    # Cyan (ANSI color 36)
+    PS1="\[\e[1;36m\][\u@\h \w]\$ \[\e[0m\]"
+fi
