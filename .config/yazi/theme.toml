@@ -1,79 +1,48 @@
 [app]
-overall = { bg = "#000000" }
+overall = { bg = "reset" }
 
 [mgr]
-cwd = { fg = "#ffffff" }
-find_keyword = { fg = "#000000", bg = "#e5c07b", bold = true } # Yellow search highlight
+cwd = { fg = "#ffffff", bold = true }
+find_keyword = { fg = "#000000", bg = "#ffffff", bold = true }
 find_position = { fg = "#555555" }
 symlink_target = { fg = "#555555", italic = true }
 border_style = { fg = "#555555" }
+marker_copied = { fg = "#000000", bg = "#ffffff" }
+marker_cut = { fg = "#000000", bg = "#ffffff" }
+marker_marked = { fg = "#000000", bg = "#ffffff" }
+marker_selected = { fg = "#000000", bg = "#ffffff" }
 
-# --- THE YELLOW SELECTIONS ---
-marker_copied = { fg = "#000000", bg = "#e5c07b" } # Yellow bg
-marker_cut = { fg = "#000000", bg = "#e5c07b" }
-marker_marked = { fg = "#000000", bg = "#e5c07b" }
-marker_selected = { fg = "#000000", bg = "#e5c07b", bold = true }
+[mode]
+normal_main = { fg = "#000000", bg = "#ffffff", bold = true }
+select_main = { fg = "#000000", bg = "#ffffff", bold = true }
+unset_main = { fg = "#000000", bg = "#ffffff", bold = true }
 
 [status]
-# Make the normal mode block yellow
-mode_normal = { fg = "#000000", bg = "#e5c07b", bold = true }
-mode_select = { fg = "#000000", bg = "#e5c07b", bold = true }
-mode_unset = { fg = "#000000", bg = "#e5c07b", bold = true }
 progress_normal = { fg = "#ffffff", bg = "#555555" }
-progress_error = { fg = "#ffffff", bg = "#e06c75" } # Red for errors
-separator_style = { fg = "#555555" }
+progress_error = { fg = "#000000", bg = "#ffffff" }
 
 [indicator]
-parent = { fg = "#555555" }
-current = { fg = "#e5c07b" } # Yellow current indicator
-preview = { fg = "#555555" }
-padding = { open = "█", close = "█" }
+parent = { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
 
 [pick]
-border = { fg = "#ffffff", bg = "#000000" }
-active = { fg = "#000000", bg = "#e5c07b" } # Yellow active menu item
+border = { fg = "#ffffff" }
+active = { fg = "#000000", bg = "#ffffff" }
 inactive = { fg = "#ffffff" }
 
-# --- FILE TYPE COLORS ---
 [filetype]
 rules = [
-    # Directories are Blue
-    { mime = "inode/directory", fg = "#61afef", bold = true },
-    
-    # Executables and Scripts are Green
-    { mime = "application/x-executable", fg = "#98c379", bold = true },
-    { mime = "application/x-sharedlib", fg = "#98c379", bold = true },
-    { mime = "text/x-shellscript", fg = "#98c379", bold = true },
-    
-    # Documents / PDFs are Red
-    { mime = "application/pdf", fg = "#e06c75" },
-    { mime = "application/msword", fg = "#e06c75" },
-    { mime = "application/vnd.openxmlformats-officedocument.wordprocessingml.document", fg = "#e06c75" },
-    
-    # Images are Magenta/Pink
-    { mime = "image/*", fg = "#c678dd" },
-    
-    # Videos and Audio are Cyan
-    { mime = "video/*", fg = "#56b6c2" },
-    { mime = "audio/*", fg = "#56b6c2" },
-    
-    # Archives (zip, tar, etc) are Orange/Yellow
-    { mime = "application/zip", fg = "#d19a66" },
-    { mime = "application/x-tar", fg = "#d19a66" },
-    { mime = "application/x-bzip2", fg = "#d19a66" },
-    { mime = "application/x-gzip", fg = "#d19a66" },
-    { mime = "application/x-rar", fg = "#d19a66" },
+    { url = "*", is = "exec", fg = "#9ece6a", bold = true },
+    { url = "*/", fg = "#7aa2f7", bold = true },
+    { mime = "image/*", fg = "#bb9af7" },
+    { mime = "{audio,video}/*", fg = "#7dcfff" },
+    { mime = "application/pdf", fg = "#f7768e" },
+    { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*}", fg = "#ff9e64" },
+    { url = "*", fg = "#ffffff" },
 ]
 
 [icon]
-rules = [
-    # Match icons to the filetype colors above
-    { mime = "inode/directory", fg = "#61afef" },
-    { mime = "application/x-executable", fg = "#98c379" },
-    { mime = "application/pdf", fg = "#e06c75" },
-    { mime = "image/*", fg = "#c678dd" },
-    { mime = "video/*", fg = "#56b6c2" },
-    { mime = "audio/*", fg = "#56b6c2" },
-    { mime = "application/zip", fg = "#d19a66" },
-    { mime = "application/x-tar", fg = "#d19a66" },
+prepend_conds = [
+    { if = "dir", text = "\uf07b", fg = "#7aa2f7" },
 ]

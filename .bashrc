@@ -18,3 +18,4 @@ else
     # Cyan (ANSI color 36)
     PS1="\[\e[1;36m\][\u@\h \w]\$ \[\e[0m\]"
 fi
+alias fastfetch='~/.config/fastfetch/startup.sh'

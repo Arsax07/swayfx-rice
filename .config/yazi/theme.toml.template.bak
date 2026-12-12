@@ -1,0 +1,68 @@
+[app]
+# 'reset' makes Yazi inherit the terminal's transparency
+overall = { bg = "reset" }
+
+[mgr]
+ratio = [1, 4, 4]
+# Using theme colors for the current directory so it switches correctly
+cwd = { fg = "@FG@", bold = true }
+find_keyword = { fg = "@BG@", bg = "@FG@", bold = true }
+find_position = { fg = "@FG_DIM@" }
+symlink_target = { fg = "@FG_DIM@", italic = true }
+border_style = { fg = "@FG_DIM@", type = "rounded" }
+
+marker_copied = { fg = "@BG@", bg = "@FG@" }
+marker_cut = { fg = "@BG@", bg = "@FG@" }
+marker_marked = { fg = "@BG@", bg = "@FG@" }
+marker_selected = { fg = "@BG@", bg = "@FG@" }
+
+[status]
+mode_normal = { fg = "@BG@", bg = "@FG@", bold = true }
+mode_select = { fg = "@BG@", bg = "@FG@", bold = true }
+mode_unset = { fg = "@BG@", bg = "@FG@", bold = true }
+progress_normal = { fg = "@FG@", bg = "@FG_DIM@" }
+progress_error = { fg = "@BG@", bg = "@FG@" }
+separator_style = { fg = "@FG_DIM@" }
+
+[indicator]
+parent = { fg = "@FG_DIM@" }
+current = { fg = "@FG@" }
+preview = { fg = "@FG_DIM@" }
+padding = { open = "█", close = "█" }
+
+[pick]
+border = { fg = "@FG@", bg = "@BG@", type = "rounded" }
+active = { fg = "@BG@", bg = "@FG@" }
+inactive = { fg = "@FG@" }
+
+[filetype]
+rules = [
+    # 1. Base rule to ensure all text is visible in light/dark mode
+    
+    # 2. Tokyo Night Colors for specific types
+    { mime = "inode/directory", fg = "#7aa2f7", bold = true }, # Blue
+    { mime = "application/x-executable", fg = "#9ece6a", bold = true }, # Green
+    { mime = "application/x-sharedlib", fg = "#9ece6a", bold = true },
+    { mime = "text/x-shellscript", fg = "#9ece6a", bold = true },
+    { mime = "application/pdf", fg = "#f7768e" }, # Red
+    { mime = "image/*", fg = "#bb9af7" }, # Magenta
+    { mime = "video/*", fg = "#7dcfff" }, # Cyan
+    { mime = "audio/*", fg = "#7dcfff" },
+    { mime = "application/zip", fg = "#ff9e64" }, # Orange
+    { mime = "application/x-tar", fg = "#ff9e64" },
+    { mime = "application/x-bzip2", fg = "#ff9e64" },
+    { mime = "application/x-gzip", fg = "#ff9e64" },
+    { mime = "application/x-rar", fg = "#ff9e64" },
+]
+
+[icon]
+rules = [
+    { mime = "inode/directory", fg = "#7aa2f7" },
+    { mime = "application/x-executable", fg = "#9ece6a" },
+    { mime = "application/pdf", fg = "#f7768e" },
+    { mime = "image/*", fg = "#bb9af7" },
+    { mime = "video/*", fg = "#7dcfff" },
+    { mime = "audio/*", fg = "#7dcfff" },
+    { mime = "application/zip", fg = "#ff9e64" },
+    { mime = "application/x-tar", fg = "#ff9e64" },
+]

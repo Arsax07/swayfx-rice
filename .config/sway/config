@@ -3,7 +3,7 @@ set $term foot
 set $menu wofi --show drun
 
 ### DISPLAY & LAYOUT
-seat seat0 xcursor_theme Bibata-Modern-Classic 24
+seat seat0 xcursor_theme Bibata-Modern-Ice 24
 output * resolution 1366x768 position 0 0
 gaps inner 4
 gaps outer 4
@@ -44,7 +44,6 @@ bindsym $mod+u exec foot -e ~/.config/scripts/update-all.sh
 
 # App
 bindsym $mod+b exec env MOZ_ENABLE_WAYLAND=0 firefox
-bindsym $mod+e exec foot yazi
 
 # Clipboard
 
@@ -170,3 +169,12 @@ bindsym $mod+v exec sh -c "cliphist list | wofi --dmenu | cliphist decode | wl-c
 
 # Emoji Picker
 bindsym $mod+period exec ~/.config/scripts/wofi-emoji
+
+# Blur and styling for the terminal
+
+# Blur and seamless styling for the terminal (no border)
+
+# Perfect borderless terminal with blur
+
+# Perfect borderless terminal
+bindsym $mod+e exec foot -o "font=IBM Plex Mono:size=10:weight=bold, Symbols Nerd Font Mono:size=10:weight=bold" yazi
