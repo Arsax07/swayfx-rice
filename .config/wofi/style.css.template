@@ -7,12 +7,12 @@ window {
     border: 2px solid @FG@;
     border-radius: 24px;
     padding: 15px;
+    font-weight: bold; /* Makes everything inside bold */
 }
 
 #input {
     background-color: @BG@;
     background-image: none;
-    box-shadow: none;
     border: 2px solid @FG_DIM@;
     border-radius: 15px;
     min-height: 30px;
@@ -22,9 +22,16 @@ window {
     font-family: "IBM Plex Sans", "Symbols Nerd Font", monospace;
     font-size: 12px;
     font-weight: bold;
+    box-shadow: none;
 }
 
-#inner-box {
+#input text {
+    background-color: transparent;
+    color: @FG@;
+    font-weight: bold;
+}
+
+#inner-box, #scroll {
     background-color: transparent;
 }
 
@@ -35,17 +42,15 @@ window {
     background-color: transparent;
     font-family: "IBM Plex Sans", "Symbols Nerd Font", monospace;
     font-size: 12px;
-}
-
-#text {
-    color: @FG@;
+    font-weight: bold; /* Makes app names bold */
 }
 
 #entry:selected {
     background-color: @FG@;
-    outline: none;
+    color: @BG@;
 }
 
 #entry:selected #text {
     color: @SEL_TEXT@;
+    font-weight: bold; /* Makes selected app name bold */
 }
